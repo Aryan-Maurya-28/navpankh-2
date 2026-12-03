@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@100..900&family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#6bd8cb", "inverse-primary": "#b7c4ff", "secondary-fixed": "#89f5e7", "primary-container": "#1d4ed8", "tertiary-fixed-dim": "#c3c0ff", "on-secondary": "#ffffff", "primary-fixed": "#dce1ff", "on-surface": "#131b2e", "on-background": "#131b2e", "primary": "#0037b0", "tertiary": "#3526bd", "on-tertiary-fixed": "#100069", "surface-container": "#eaedff", "on-secondary-fixed": "#00201d", "tertiary-container": "#4e45d5", "surface-bright": "#faf8ff", "secondary-container": "#86f2e4", "on-error-container": "#93000a", "on-error": "#ffffff", "on-primary-container": "#cad3ff", "outline": "#747686", "surface-container-lowest": "#ffffff", "surface": "#faf8ff", "surface-container-low": "#f2f3ff", "surface-container-highest": "#dae2fd", "secondary": "#006a61", "on-tertiary-fixed-variant": "#372abf", "surface-dim": "#d2d9f4", "surface-container-high": "#e2e7ff", "on-tertiary-container": "#d3d0ff", "on-secondary-fixed-variant": "#005049", "on-surface-variant": "#434655", "on-primary-fixed-variant": "#0039b5", "primary-fixed-dim": "#b7c4ff", "on-secondary-container": "#006f66", "surface-tint": "#2151da", "on-tertiary": "#ffffff", "background": "#faf8ff", "on-primary-fixed": "#001551", "surface-variant": "#dae2fd", "tertiary-fixed": "#e3dfff", "inverse-surface": "#283044", "inverse-on-surface": "#eef0ff", "error-container": "#ffdad6", "outline-variant": "#c4c5d7", "on-primary": "#ffffff", "error": "#ba1a1a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin-tablet": "2rem", "gutter-tablet": "1.5rem", "margin-desktop": "3rem", "gutter": "1rem", "margin": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter-desktop": "2rem", "space-xs": "0.25rem" }, "fontFamily": { "body-lg": ["Atkinson Hyperlegible Next"], "display-lg": ["Inter"], "body-md": ["Atkinson Hyperlegible Next"], "headline-lg": ["Inter"], "label-sm": ["Atkinson Hyperlegible Next"], "label-md": ["Atkinson Hyperlegible Next"], "label-lg": ["Atkinson Hyperlegible Next"], "headline-md": ["Inter"], "headline-lg-mobile": ["Inter"], "body-sm": ["Atkinson Hyperlegible Next"], "display-lg-mobile": ["Inter"], "headline-sm": ["Inter"] }, "fontSize": { "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "label-lg": ["16px", { "lineHeight": "24px", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-28 flex flex-col justify-between px-margin py-space-xs"><div class="h-11 flex items-center justify-between gap-space-xs overflow-x-auto no-scrollbar"><div aria-label="Language selector" class="inline-flex items-center bg-surface-container-low rounded-full p-0.5" role="group"><button aria-pressed="true" class="h-9 px-space-sm rounded-full bg-primary text-on-primary font-label-sm text-label-sm min-w-[36px] flex items-center justify-center transition-colors">EN</button><button aria-pressed="false" class="h-9 px-space-sm rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm min-w-[36px] flex items-center justify-center transition-colors">हिंदी</button><button aria-pressed="false" class="h-9 px-space-sm rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm min-w-[36px] flex items-center justify-center transition-colors">मराठी</button></div><div class="flex items-center gap-1.5 shrink-0"><button aria-label="Toggle font size" class="h-10 min-w-[44px] px-space-xs rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center gap-0.5 transition-colors"><span class="material-symbols-outlined text-[18px]">format_size</span><span class="font-label-sm text-label-sm font-bold">A+</span></button><button aria-label="Toggle high contrast" class="w-10 h-10 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[20px]">contrast</span></button><button aria-label="Toggle dyslexia friendly font" class="w-10 h-10 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[20px]">menu_book</span></button><button aria-label="Read screen aloud" class="h-10 px-space-sm rounded-full bg-primary text-on-primary hover:bg-primary-container flex items-center justify-center gap-1 shadow-sm transition-colors"><span class="material-symbols-outlined text-[20px]">volume_up</span><span class="font-label-sm text-label-sm hidden sm:inline">Listen</span></button></div></div><div class="h-14 flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Navpankh Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBT9u5qcODB0HUkA7plTOyLaHjziy-erZ59TNMAbgu5MHpUspivHWuB8hXbKHbWkUtFkn8dtqAhXzRnS3KCJkcNLXtZQ3by-ld7j4dS4jY7aK9Xi_QfRqBfW2n5vH1YXLTIixNImNWYY43jj20yyiCCIVCODbPLX9lO6k4NLspFMUoQlUl7zJfG0_HXVIHY5Rp4AtTV6JJ4kk3N0jX_cn8nL8siRoL_O7pfFBqywRN1lw"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-primary leading-none">Navpankh</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium leading-none mt-1">Jobs</span></div></div><div class="flex items-center gap-space-sm"><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCofS3QDRzBHUI6MVzZ7wlncdZPWinq6AF4_yXxzEc7nmI2haANXSsn_VM32p51Oo9skrxvhRbkTpMvL0IcDQSnTJFuWB0WGZTllc1x83N2OlYWlg4T1Rkrdvf-9dgKlZ5x49WOMfCMSscvIB-oAKuVag-cYKUIaLpKaJ2bRiHMvdXahd6DNUSvD3yA5h6Z4LXBhYtz1PhjDlYlghZI2DID-uHyFcMTZdAlFKWq2c-s"/><span class="absolute -bottom-0.5 -right-0.5 w-4 h-4 bg-secondary text-on-secondary rounded-full flex items-center justify-center ring-2 ring-surface shadow-xs" title="Verified Citizen Profile"><span class="material-symbols-outlined text-[11px] leading-none font-bold">verified</span></span></div></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-28 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-6 space-y-4">
+<!-- Interactive Audio Summary Announcement Chip -->
+<section class="w-full bg-surface-container-high rounded-xl p-space-sm flex items-center justify-between gap-space-sm shadow-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">hearing</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-bold text-on-surface truncate">Audio Job Digest</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">3 newly matched quotas today</span>
+</div>
+</div>
+<button aria-label="Listen to available jobs audio digest" class="h-10 px-3 bg-primary-container text-on-primary rounded-lg font-label-md text-label-md flex items-center gap-1 shrink-0 active:scale-95 transition-transform" id="ttsJobsSummaryBtn">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+<span>Play (45s)</span>
+</button>
+</section>
+<!-- Horizontal Scrollable Filter Chips -->
+<section aria-label="Job filters" class="w-full -mx-margin px-margin overflow-x-auto no-scrollbar py-0.5" role="region">
+<div class="flex items-center gap-2 min-w-max">
+<button aria-pressed="true" class="h-11 px-4 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center gap-1.5 shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>All Jobs (142)</span>
+</button>
+<button aria-pressed="false" class="h-11 px-4 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md flex items-center gap-1.5 shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[18px] text-secondary">home_work</span>
+<span>Work From Home (64)</span>
+</button>
+<button aria-pressed="false" class="h-11 px-4 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md flex items-center gap-1.5 shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[18px] text-primary">domain</span>
+<span>Hybrid</span>
+</button>
+<button aria-pressed="false" class="h-11 px-4 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md flex items-center gap-1.5 shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[18px] text-tertiary">assured_workload</span>
+<span>Govt / PSU Quota 4% RPwD (28)</span>
+</button>
+<button aria-pressed="false" class="h-11 px-4 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md flex items-center gap-1.5 shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[18px] text-secondary">accessible</span>
+<span>Wheelchair Friendly</span>
+</button>
+</div>
+</section>
+<!-- Featured Banner Card: AI Mock Interview Coach -->
+<section class="w-full relative overflow-hidden rounded-xl bg-gradient-to-br from-primary-container via-tertiary to-primary p-space-md text-on-primary shadow-md">
+<div class="relative z-10 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest/20 backdrop-blur-md text-on-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] animate-pulse">record_voice_over</span>
+<span>Assistive AI Coach • 24/7 Free</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
+<span class="font-label-sm text-label-sm font-semibold text-secondary-fixed">Live ISL Ready</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-primary tracking-tight">
+          Practice Mock Interviews with AI Coach
+        </h2>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+          Real-time practice tailored to your accessibility needs. Choose speech, sign language gestures, or comfortable screen reading prompts.
+        </p>
+</div>
+<!-- Feature Badges Multi-modal -->
+<div class="grid grid-cols-1 gap-1.5 py-1">
+<div class="flex items-center gap-2 text-on-primary/95 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">mic</span>
+<span>Voice Speech-to-Text with accent adaptation</span>
+</div>
+<div class="flex items-center gap-2 text-on-primary/95 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">sign_language</span>
+<span>Indian Sign Language (ISL) Video prompts</span>
+</div>
+<div class="flex items-center gap-2 text-on-primary/95 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">text_fields</span>
+<span>Plain Text with dyslexic font & extended timers</span>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+<button class="h-12 px-space-md rounded-xl bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm active:scale-95 transition-all" id="launchAIBtn">
+<span class="material-symbols-outlined text-[20px]">smart_toy</span>
+<span>Start 5-Min Practice Session</span>
+</button>
+<span class="font-label-sm text-label-sm text-center text-on-primary/80 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[15px]">verified_user</span>
+          Zero performance bias
+        </span>
+</div>
+</div>
+</section>
+<!-- Job Cards Feed Header -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Verified Openings</h3>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2.5 py-1 rounded-full font-medium">Sorted by UDID match</span>
+</div>
+<!-- Job Card 1: Tata Consultancy Services -->
+<article class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-xs flex flex-col gap-3 relative">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[28px]">code_blocks</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-sm text-label-sm font-bold text-secondary bg-secondary-container/40 px-2 py-0.5 rounded-full inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+              Equal Opportunity Employer
+            </span>
+</div>
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate mt-0.5">Junior Python Developer</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-medium">Tata Consultancy Services (TCS)</p>
+</div>
+</div>
+<button aria-label="Bookmark Junior Python Developer at TCS" class="w-10 h-10 rounded-full hover:bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">bookmark_border</span>
+</button>
+</div>
+<!-- Metadata Pill Grid -->
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<div class="inline-flex items-center gap-1 text-on-surface font-label-md text-label-md bg-surface-container-low px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[16px] text-primary">currency_rupee</span>
+<span class="font-bold">₹4.5 - ₹6.2 LPA</span>
+</div>
+<div class="inline-flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm bg-surface-container-low px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">location_on</span>
+<span>Mumbai (Hybrid)</span>
+</div>
+<div class="inline-flex items-center gap-1 text-on-secondary-container font-label-sm text-label-sm bg-secondary-container px-2.5 py-1 rounded-lg font-bold">
+<span class="material-symbols-outlined text-[15px]">diversity_3</span>
+<span>Locomotor & Low Vision Quota</span>
+</div>
+</div>
+<!-- Accessibility Badges (Dual Encoded) -->
+<div class="bg-surface-container-low/60 rounded-xl p-2.5 flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">check_circle</span>
+        Workplace Accommodations Guaranteed:
+      </span>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">visibility</span>
+          Screen-Reader Ready
+        </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">accessible_forward</span>
+          Wheelchair Accessible Ramp
+        </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">devices_other</span>
+          Assistive Tech Provided
+        </span>
+</div>
+</div>
+<!-- Action Section -->
+<div class="flex items-center justify-between pt-1 gap-2">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">bolt</span>
+<span>98% Profile Match</span>
+</div>
+<button aria-label="1-Tap Apply with UDID for Junior Python Developer" class="h-12 px-space-md bg-primary hover:bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm active:scale-95 transition-all min-w-[170px]">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+<span>1-Tap Apply with UDID</span>
+</button>
+</div>
+</article>
+<!-- Job Card 2: Wipro Equal Opportunity -->
+<article class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-xs flex flex-col gap-3 relative">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[28px]">analytics</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-sm text-label-sm font-bold text-on-secondary-fixed-variant bg-secondary-fixed/50 px-2 py-0.5 rounded-full inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">home</span>
+              Full Remote Freedom
+            </span>
+</div>
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate mt-0.5">Data Operations Associate</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-medium">Wipro Equal Opportunity Initiative</p>
+</div>
+</div>
+<button aria-label="Bookmark Data Operations Associate at Wipro" class="w-10 h-10 rounded-full hover:bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">bookmark_border</span>
+</button>
+</div>
+<!-- Metadata Pill Grid -->
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<div class="inline-flex items-center gap-1 text-on-surface font-label-md text-label-md bg-surface-container-low px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[16px] text-primary">currency_rupee</span>
+<span class="font-bold">₹3.8 - ₹5.0 LPA</span>
+</div>
+<div class="inline-flex items-center gap-1 text-on-secondary font-label-sm text-label-sm bg-secondary px-2.5 py-1 rounded-lg font-bold">
+<span class="material-symbols-outlined text-[15px]">wifi</span>
+<span>100% Remote / WFH</span>
+</div>
+<div class="inline-flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm bg-surface-container-low px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[15px] text-tertiary">groups</span>
+<span>Deaf / Hard-of-Hearing Focus</span>
+</div>
+</div>
+<!-- Accessibility Badges (Dual Encoded) -->
+<div class="bg-surface-container-low/60 rounded-xl p-2.5 flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">check_circle</span>
+        Workplace Accommodations Guaranteed:
+      </span>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">schedule</span>
+          Flexible Hours
+        </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">transcribe</span>
+          Speech-to-Text Accommodated
+        </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">subtitles</span>
+          Audio Transcripts
+        </span>
+</div>
+</div>
+<!-- Action Section -->
+<div class="flex items-center justify-between pt-1 gap-2">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">bolt</span>
+<span>94% Profile Match</span>
+</div>
+<button aria-label="1-Tap Apply with UDID for Data Operations Associate" class="h-12 px-space-md bg-primary hover:bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm active:scale-95 transition-all min-w-[170px]">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+<span>1-Tap Apply with UDID</span>
+</button>
+</div>
+</article>
+<!-- Job Card 3: State Bank of India (PSU / Govt) -->
+<article class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-xs flex flex-col gap-3 relative">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[28px]">account_balance</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-sm text-label-sm font-bold text-on-primary bg-primary px-2 py-0.5 rounded-full inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">military_tech</span>
+              Central PSU Entitlement
+            </span>
+</div>
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface truncate mt-0.5">Junior Associate (Clerical)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-medium">State Bank of India (Govt. of India Undertaking)</p>
+</div>
+</div>
+<button aria-label="Bookmark SBI Junior Associate" class="w-10 h-10 rounded-full hover:bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">bookmark_border</span>
+</button>
+</div>
+<!-- Metadata Pill Grid -->
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<div class="inline-flex items-center gap-1 text-on-surface font-label-md text-label-md bg-surface-container-low px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[16px] text-primary">payments</span>
+<span class="font-bold">Govt Pay Scale: ₹32,000/mo</span>
+</div>
+<div class="inline-flex items-center gap-1 text-on-tertiary-container font-label-sm text-label-sm bg-tertiary-container/20 px-2.5 py-1 rounded-lg font-bold">
+<span class="material-symbols-outlined text-[15px] text-tertiary">balance</span>
+<span>Govt/PSU 4% RPwD Quota</span>
+</div>
+<div class="inline-flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm bg-surface-container-low px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[15px] text-secondary">pin_drop</span>
+<span>Pan-India Branch Allocation</span>
+</div>
+</div>
+<!-- Accessibility Badges (Dual Encoded) -->
+<div class="bg-surface-container-low/60 rounded-xl p-2.5 flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">check_circle</span>
+        Mandated Exam & Work Protections:
+      </span>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">edit_document</span>
+          Scribe Accommodated
+        </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">more_time</span>
+          Extra Exam Time (Compensatory)
+        </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary">gavel</span>
+          RPwD Act 2016 Compliant
+        </span>
+</div>
+</div>
+<!-- Action Section -->
+<div class="flex items-center justify-between pt-1 gap-2">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">security</span>
+<span>Reservation Quota Validated</span>
+</div>
+<button aria-label="1-Tap Apply with UDID for SBI Junior Associate" class="h-12 px-space-md bg-primary hover:bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm active:scale-95 transition-all min-w-[170px]">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+<span>1-Tap Apply with UDID</span>
+</button>
+</div>
+</article>
+<!-- Bottom Collapsible Card: 4-Step Job Readiness Checklist -->
+<section class="w-full bg-surface-container-lowest rounded-xl shadow-xs overflow-hidden transition-all duration-300">
+<!-- Header Trigger Toggle -->
+<button aria-controls="readinessContent" aria-expanded="true" class="w-full p-space-md flex items-center justify-between text-left hover:bg-surface-container-low transition-colors" id="readinessToggle">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">checklist</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface">Job Readiness Checklist</h4>
+<span class="font-label-sm text-label-sm bg-secondary text-on-secondary px-2 py-0.2 rounded-full font-bold">2/4 Done</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Complete steps to unlock priority employer recommendations</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[24px] transform transition-transform duration-200" id="toggleIcon">expand_less</span>
+</button>
+<!-- Collapsible Body -->
+<div class="px-space-md pb-space-md flex flex-col gap-3" id="readinessContent">
+<!-- Step 1 (Done) -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface truncate">Step 1: Resume optimized for ATS & PwD profile</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Completed on 14 Oct • Screen reader optimized</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]">task_alt</span>
+</div>
+<!-- Step 2 (Done) -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface truncate">Step 2: UDID Disability Certificate linked</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Verified via Swavlamban Portal (Locomotor 45%)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]">verified</span>
+</div>
+<!-- Step 3 (Pending - In Progress) -->
+<div class="flex flex-col gap-2 p-3 rounded-xl bg-surface-container-high/60">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 font-label-sm text-label-sm font-bold shadow-xs">
+              3
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface truncate">Step 3: Complete 1 AI Mock Interview</span>
+<span class="font-body-sm text-body-sm text-primary font-semibold">In Progress (78% finished)</span>
+</div>
+</div>
+<button class="h-9 px-3 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-bold shrink-0 flex items-center gap-1 active:scale-95 transition-all">
+<span>Resume</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+<!-- Progress bar dual coded with label -->
+<div class="w-full bg-surface-container rounded-full h-2 overflow-hidden mt-0.5">
+<div aria-label="Mock interview completion progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="78" class="bg-primary h-2 rounded-full" role="progressbar" style="width: 78%"></div>
+</div>
+</div>
+<!-- Step 4 (Optional) -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-7 h-7 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center shrink-0 font-label-sm text-label-sm font-bold">
+            4
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface truncate">Step 4: Video Pitch in ISL / Voice</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Optional • Increases direct interview call rate by 3x</span>
+</div>
+</div>
+<button class="h-9 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-bold shrink-0 shadow-xs flex items-center gap-1 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">videocam</span>
+<span>Record (60s)</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Interactive Collapsible Checklist Logic
+  (function initCollapsible() {
+    const toggleBtn = document.getElementById('readinessToggle');
+    const content = document.getElementById('readinessContent');
+    const toggleIcon = document.getElementById('toggleIcon');
+
+    if (toggleBtn && content && toggleIcon) {
+      toggleBtn.addEventListener('click', () => {
+        const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+        toggleBtn.setAttribute('aria-expanded', String(!isExpanded));
+        if (isExpanded) {
+          content.classList.add('hidden');
+          toggleIcon.textContent = 'expand_more';
+        } else {
+          content.classList.remove('hidden');
+          toggleIcon.textContent = 'expand_less';
+        }
+      });
+    }
+  })();
+
+  // Mock Audio Announcement Playback Feedback
+  (function initAudioFeedback() {
+    const audioBtn = document.getElementById('ttsJobsSummaryBtn');
+    if (audioBtn) {
+      let isPlaying = false;
+      audioBtn.addEventListener('click', () => {
+        isPlaying = !isPlaying;
+        if (isPlaying) {
+          audioBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">sync</span><span>Playing...</span>';
+          audioBtn.classList.replace('bg-primary-container', 'bg-secondary');
+        } else {
+          audioBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">volume_up</span><span>Play (45s)</span>';
+          audioBtn.classList.replace('bg-secondary', 'bg-primary-container');
+        }
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.06)]" data-active-classes="text-primary after:content-[''] after:w-8 after:h-0.5 after:bg-primary after:rounded-full after:mt-0.5"><div class="h-20 px-space-xs flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 transition-all text-primary after:content-[''] after:w-8 after:h-0.5 after:bg-primary after:rounded-full after:mt-0.5" data-path="jobs" href="#"><span class="material-symbols-outlined text-[24px]">work</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Jobs</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="learn" href="#"><span class="material-symbols-outlined text-[24px]">school</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Learn</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="schemes" href="#"><span class="material-symbols-outlined text-[24px]">account_balance</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Schemes</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="vault-me" href="#"><span class="material-symbols-outlined text-[24px]">badge</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Vault & Me</span></a></div></nav></body></html>

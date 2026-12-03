@@ -1,0 +1,4 @@
+export const ASSETS = {
+  // NavPankh emblem
+  logo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDkqHXZs7SVnGe8f3T1ZsBXcMuT589OXkgdXBIiwg0Ep4Jh2JeREYf-rQeet14bDOeCubkFLREF3eIqDJY8gZ_r4LhxvzW3o3Ew6JUf3tukWwHI0s4QAbtGFtPOxPLDMWP7Z-gvaqtrAVU_J7lpAuG1kgpYX3UjUZOiLsL47SonmHg83ERfLB3qof7YaoFNTReFy_mYs2lt_-nW7OXeut6IC4fM1k8GZId5_vCStIvRu9eWf8Z78Qta3w',
+};

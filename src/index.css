@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* DESIGN TOKENS */
+:root {
+  --bg: #f1f3f6;
+  --surface: #ffffff;
+  --ink: #16202e;
+  --muted: #5a6678;
+  --line: #dfe3ea;
+  --brand: #0a5fd6;
+  --soft: #e8f0fd;
+  --ok: #0b6b45;
+  --okbg: #e0f5ea;
+  --warn: #8f3a00;
+  --warnbg: #fff0dc;
+  --gold: #f5a524;
+
+  /* Glass recipe tokens - light */
+  --glass-bg: rgba(255, 255, 255, 0.74);
+  --glass-border: rgba(255, 255, 255, 0.7);
+  --glass-highlight: rgba(255, 255, 255, 0.85);
+  --glass-shadow: rgba(0, 0, 0, 0.08);
+
+  --font-base-size: 16px;
+}
+
+.dark {
+  --bg: #0c121c;
+  --surface: #151d2b;
+  --ink: #edf1f7;
+  --muted: #a2b0c5;
+  --line: #273349;
+  --brand: #7fa7ff;
+  --soft: #1b2c50;
+  --ok: #6fe0b0;
+  --okbg: #0f3326;
+  --warn: #ffc27a;
+  --warnbg: #3b2a0b;
+  --gold: #f5a524;
+
+  /* Glass recipe tokens - dark */
+  --glass-bg: rgba(21, 29, 43, 0.74);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-highlight: rgba(255, 255, 255, 0.15);
+  --glass-shadow: rgba(0, 0, 0, 0.35);
+}
+
+/* HIGH CONTRAST MODE TOKENS */
+html.high-contrast-mode {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --ink: #000000;
+  --muted: #222222;
+  --line: #000000;
+  --brand: #003799;
+  --soft: #e6eefc;
+  --ok: #004d26;
+  --okbg: #d0fae5;
+  --warn: #772b00;
+  --warnbg: #ffe4cc;
+  --gold: #b36b00;
+
+  --glass-bg: #ffffff;
+  --glass-border: #000000;
+  --glass-highlight: transparent;
+  --glass-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+html.high-contrast-mode.dark {
+  --bg: #000000;
+  --surface: #0a0e17;
+  --ink: #ffffff;
+  --muted: #f0f0f0;
+  --line: #ffffff;
+  --brand: #99c0ff;
+  --soft: #102040;
+  --ok: #79f8be;
+  --okbg: #042e1d;
+  --warn: #ffcf88;
+  --warnbg: #442805;
+  --gold: #ffd24d;
+
+  --glass-bg: #0a0e17;
+  --glass-border: #ffffff;
+  --glass-highlight: transparent;
+  --glass-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* BASE STYLING */
+html {
+  font-family: 'Source Sans 3', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: var(--font-base-size);
+  background-color: var(--bg);
+  color: var(--ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: inherit;
+  background-color: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+/* VISIBLE 3PX FOCUS RING IN GOLD */
+:focus-visible {
+  outline: 3px solid var(--gold) !important;
+  outline-offset: 2px !important;
+}
+
+/* SUBTLE BLUE WASH GRADIENT AT TOP OF PAGE */
+.page-blue-wash {
+  background-image: radial-gradient(130% 360px at 50% 0%, rgba(10, 95, 214, 0.08) 0%, rgba(10, 95, 214, 0.02) 65%, transparent 100%);
+  background-repeat: no-repeat;
+}
+
+.dark .page-blue-wash {
+  background-image: radial-gradient(130% 360px at 50% 0%, rgba(127, 167, 255, 0.1) 0%, rgba(127, 167, 255, 0.02) 65%, transparent 100%);
+  background-repeat: no-repeat;
+}
+
+/* GLASS RECIPE (Used ONLY on top nav, accessibility panel, modals, bottom tab bar) */
+.glass-panel {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 0 var(--glass-highlight), 0 8px 32px 0 var(--glass-shadow);
+}
+
+/* GLASS FALLBACK: Fall back to solid surface when unsupported or high-contrast */
+@supports not (backdrop-filter: blur(20px)) {
+  .glass-panel {
+    background-color: var(--surface) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-color: var(--line) !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-panel {
+    background-color: var(--surface) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-color: var(--line) !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .glass-panel {
+    background-color: var(--surface) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-color: var(--ink) !important;
+  }
+}
+
+html.high-contrast-mode .glass-panel {
+  background-color: var(--surface) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-color: var(--line) !important;
+  box-shadow: none !important;
+}
+
+/* SAFE AREA UTILITIES */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 12px);
+}
+
+/* NO SCROLLBAR */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

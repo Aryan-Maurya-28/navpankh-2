@@ -1,0 +1,6 @@
+{
+  "name": "NavPankh",
+  "description": "National PwD Empowerment Initiative gateway for verified government scholarships, accessible jobs, assistive tech grants, and peer community across India.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

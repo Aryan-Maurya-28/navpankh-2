@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@100..900&family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed-dim": "#6bd8cb", "inverse-primary": "#b7c4ff", "secondary-fixed": "#89f5e7", "primary-container": "#1d4ed8", "tertiary-fixed-dim": "#c3c0ff", "on-secondary": "#ffffff", "primary-fixed": "#dce1ff", "on-surface": "#131b2e", "on-background": "#131b2e", "primary": "#0037b0", "tertiary": "#3526bd", "on-tertiary-fixed": "#100069", "surface-container": "#eaedff", "on-secondary-fixed": "#00201d", "tertiary-container": "#4e45d5", "surface-bright": "#faf8ff", "secondary-container": "#86f2e4", "on-error-container": "#93000a", "on-error": "#ffffff", "on-primary-container": "#cad3ff", "outline": "#747686", "surface-container-lowest": "#ffffff", "surface": "#faf8ff", "surface-container-low": "#f2f3ff", "surface-container-highest": "#dae2fd", "secondary": "#006a61", "on-tertiary-fixed-variant": "#372abf", "surface-dim": "#d2d9f4", "surface-container-high": "#e2e7ff", "on-tertiary-container": "#d3d0ff", "on-secondary-fixed-variant": "#005049", "on-surface-variant": "#434655", "on-primary-fixed-variant": "#0039b5", "primary-fixed-dim": "#b7c4ff", "on-secondary-container": "#006f66", "surface-tint": "#2151da", "on-tertiary": "#ffffff", "background": "#faf8ff", "on-primary-fixed": "#001551", "surface-variant": "#dae2fd", "tertiary-fixed": "#e3dfff", "inverse-surface": "#283044", "inverse-on-surface": "#eef0ff", "error-container": "#ffdad6", "outline-variant": "#c4c5d7", "on-primary": "#ffffff", "error": "#ba1a1a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin-tablet": "2rem", "gutter-tablet": "1.5rem", "margin-desktop": "3rem", "gutter": "1rem", "margin": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter-desktop": "2rem", "space-xs": "0.25rem" }, "fontFamily": { "body-lg": ["Atkinson Hyperlegible Next"], "display-lg": ["Inter"], "body-md": ["Atkinson Hyperlegible Next"], "headline-lg": ["Inter"], "label-sm": ["Atkinson Hyperlegible Next"], "label-md": ["Atkinson Hyperlegible Next"], "label-lg": ["Atkinson Hyperlegible Next"], "headline-md": ["Inter"], "headline-lg-mobile": ["Inter"], "body-sm": ["Atkinson Hyperlegible Next"], "display-lg-mobile": ["Inter"], "headline-sm": ["Inter"] }, "fontSize": { "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "label-lg": ["16px", { "lineHeight": "24px", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "30px", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-28 flex flex-col justify-between px-margin py-space-xs"><div class="h-11 flex items-center justify-between gap-space-xs overflow-x-auto no-scrollbar"><div aria-label="Language selector" class="inline-flex items-center bg-surface-container-low rounded-full p-0.5" role="group"><button aria-pressed="true" class="h-9 px-space-sm rounded-full bg-primary text-on-primary font-label-sm text-label-sm min-w-[36px] flex items-center justify-center transition-colors">EN</button><button aria-pressed="false" class="h-9 px-space-sm rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm min-w-[36px] flex items-center justify-center transition-colors">हिंदी</button><button aria-pressed="false" class="h-9 px-space-sm rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm min-w-[36px] flex items-center justify-center transition-colors">मराठी</button></div><div class="flex items-center gap-1.5 shrink-0"><button aria-label="Toggle font size" class="h-10 min-w-[44px] px-space-xs rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center gap-0.5 transition-colors"><span class="material-symbols-outlined text-[18px]">format_size</span><span class="font-label-sm text-label-sm font-bold">A+</span></button><button aria-label="Toggle high contrast" class="w-10 h-10 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[20px]">contrast</span></button><button aria-label="Toggle dyslexia friendly font" class="w-10 h-10 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[20px]">menu_book</span></button><button aria-label="Read screen aloud" class="h-10 px-space-sm rounded-full bg-primary text-on-primary hover:bg-primary-container flex items-center justify-center gap-1 shadow-sm transition-colors"><span class="material-symbols-outlined text-[20px]">volume_up</span><span class="font-label-sm text-label-sm hidden sm:inline">Listen</span></button></div></div><div class="h-14 flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Navpankh Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBT9u5qcODB0HUkA7plTOyLaHjziy-erZ59TNMAbgu5MHpUspivHWuB8hXbKHbWkUtFkn8dtqAhXzRnS3KCJkcNLXtZQ3by-ld7j4dS4jY7aK9Xi_QfRqBfW2n5vH1YXLTIixNImNWYY43jj20yyiCCIVCODbPLX9lO6k4NLspFMUoQlUl7zJfG0_HXVIHY5Rp4AtTV6JJ4kk3N0jX_cn8nL8siRoL_O7pfFBqywRN1lw"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm font-bold tracking-tight text-primary leading-none">Navpankh</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium leading-none mt-1">Learn</span></div></div><div class="flex items-center gap-space-sm"><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCofS3QDRzBHUI6MVzZ7wlncdZPWinq6AF4_yXxzEc7nmI2haANXSsn_VM32p51Oo9skrxvhRbkTpMvL0IcDQSnTJFuWB0WGZTllc1x83N2OlYWlg4T1Rkrdvf-9dgKlZ5x49WOMfCMSscvIB-oAKuVag-cYKUIaLpKaJ2bRiHMvdXahd6DNUSvD3yA5h6Z4LXBhYtz1PhjDlYlghZI2DID-uHyFcMTZdAlFKWq2c-s"/><span class="absolute -bottom-0.5 -right-0.5 w-4 h-4 bg-secondary text-on-secondary rounded-full flex items-center justify-center ring-2 ring-surface shadow-xs" title="Verified Citizen Profile"><span class="material-symbols-outlined text-[11px] leading-none font-bold">verified</span></span></div></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-28 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-20">
+<!-- Skill Gap & Pathway Progress Summary Card -->
+<section aria-labelledby="track-heading" class="w-full bg-surface-container-low rounded-xl p-space-md shadow-sm mb-space-md">
+<div class="flex items-start justify-between gap-space-sm mb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Recommended For You</span>
+</div>
+<div class="inline-flex items-center gap-1 bg-surface-container-highest px-2 py-0.5 rounded-full text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span>2 Badges Earned</span>
+</div>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight mb-space-xs" id="track-heading">
+      BCA Graduate Track: Web & AI Accessibility Specialist
+    </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+      Based on your profile, complete 1 more certified unit to unlock direct referrals for PwD-exclusive tech placements.
+    </p>
+<!-- Overall Skill Level Bar & Metrics -->
+<div class="bg-surface-container-lowest rounded-lg p-space-sm shadow-xs mb-space-xs">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">trending_up</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Track Completion</span>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold">68%</span>
+</div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="68" class="w-full h-3 bg-surface-container rounded-full overflow-hidden" role="progressbar">
+<div class="h-full bg-primary rounded-full transition-all duration-500 ease-out" style="width: 68%;"></div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">school</span>
+        Curated with DEPwD & Skill India
+      </span>
+<button aria-label="View learning path roadmap" class="font-label-sm text-label-sm text-primary font-bold hover:underline flex items-center gap-0.5">
+<span>View Path</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Filter Ribbon (Horizontal Scrollable Accessible Chips) -->
+<section aria-label="Course Filters" class="w-full mb-space-md">
+<div class="flex items-center justify-between mb-space-xs">
+<h3 class="font-label-md text-label-md text-on-surface font-bold">Adaptation & Format</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">5 Available</span>
+</div>
+<div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar" role="tablist">
+<button aria-selected="true" class="filter-chip active flex items-center gap-1.5 px-3 py-2 rounded-full bg-primary text-on-primary font-label-sm text-label-sm whitespace-nowrap shadow-xs transition-colors shrink-0" role="tab">
+<span class="material-symbols-outlined text-[16px]">apps</span>
+<span>All Formats</span>
+</button>
+<button aria-selected="false" class="filter-chip flex items-center gap-1.5 px-3 py-2 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-sm text-label-sm whitespace-nowrap transition-colors shrink-0" role="tab">
+<span class="material-symbols-outlined text-[16px] text-primary">headphones</span>
+<span>Audio-First</span>
+</button>
+<button aria-selected="false" class="filter-chip flex items-center gap-1.5 px-3 py-2 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-sm text-label-sm whitespace-nowrap transition-colors shrink-0" role="tab">
+<span class="material-symbols-outlined text-[16px] text-secondary">sign_language</span>
+<span>ISL Sign Video + Captions</span>
+</button>
+<button aria-selected="false" class="filter-chip flex items-center gap-1.5 px-3 py-2 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-sm text-label-sm whitespace-nowrap transition-colors shrink-0" role="tab">
+<span class="material-symbols-outlined text-[16px] text-tertiary">screen_search_desktop</span>
+<span>Screen-Reader Compatible</span>
+</button>
+<button aria-selected="false" class="filter-chip flex items-center gap-1.5 px-3 py-2 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest font-label-sm text-label-sm whitespace-nowrap transition-colors shrink-0" role="tab">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>Govt Certified</span>
+</button>
+</div>
+</section>
+<!-- Course Cards Stack -->
+<section aria-label="Available Courses" class="flex flex-col gap-space-md w-full">
+<!-- Course Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-space-xs mb-space-xs">
+<div class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">policy</span>
+<span>Skill India & W3Cx</span>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span>6 Weeks</span>
+</span>
+</div>
+<div class="flex gap-space-sm mb-space-xs">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Indian software developer with vision impairment sitting in modern accessible workplace reviewing web accessibility audit code with assistive audio interface studio lighting modern clean look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ7o6Jb7sFXRZHW4D1fKHXL5BkmGib3vMTKci54UJRmjYamoNiQrlYpLtIhnbe9btiNIsePyg2Rr8i6Enx3Zrg-OA2kvLvQNiI02Uq7x0lViEkUAI-yS7X1hjdUfyaE1wkOdtSUJt_Cb1NhpYwb4BtP3x4RD8HZ-OiqQn59orb9QZ-QiZIsn9ll9xIoedS72S7_UQtGcOp6Fc3_4j2vJXYdIoF-JEHuitlDl0cvbw1"/>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight line-clamp-2">
+              Accessible Web Development & WCAG 2.2 Standards
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">
+              Building compliant frontend code with aria landmarks and focus order.
+            </p>
+</div>
+</div>
+<!-- Adaptations Badges -->
+<div class="flex flex-wrap gap-1.5 my-space-xs">
+<span class="inline-flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">volume_up</span>
+<span>Audio-First with Full Described Audio</span>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">keyboard</span>
+<span>Screen-Reader Certified (NVDA/JAWS)</span>
+</span>
+</div>
+<!-- Progress Indicator -->
+<div class="my-space-sm bg-surface-container-low rounded-lg p-2.5">
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm mb-1">
+<span class="font-semibold">Module 4 of 6: ARIA Dynamic Roles</span>
+<span class="font-bold text-primary">65% Done</span>
+</div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="65" class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden" role="progressbar">
+<div class="h-full bg-primary rounded-full" style="width: 65%;"></div>
+</div>
+</div>
+</div>
+<div class="pt-space-xs flex items-center gap-space-sm">
+<button aria-label="Continue Learning Accessible Web Development Module 4" class="flex-1 h-12 bg-primary hover:bg-primary-container text-on-primary rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+<span>Continue Learning (Module 4)</span>
+</button>
+<button aria-label="Download course transcripts for offline read" class="w-12 h-12 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface flex items-center justify-center shrink-0 transition-colors">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+</article>
+<!-- Course Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-space-xs mb-space-xs">
+<div class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">account_balance</span>
+<span>Swayam & NIELIT</span>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span>4 Weeks</span>
+</span>
+</div>
+<div class="flex gap-space-sm mb-space-xs">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Female deaf professional practicing Indian Sign Language while using ergonomic computer setup in bright educational lab setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6CXBY_BufD0I8MxQ3YaiVIp1QyU99x0bLmruYXQ6x1ZKrzRdU5rrf5zkS-4pWJNyYRMVHWIOTRg0EBEfj1nyPByuh0hFsW9jlI3Eyb-rkpnrA3x_CY4pk5tJDIPsFdvbZErJCadbm604z9w56BqO_-DrfbF9Yxl81IEvgbac6yblHyJ3dX6tTAsuNv4eIsT_0XqZfdNOnoPkgXxxmswdiNTTXS_pytIQQqvKM3jnO"/>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight line-clamp-2">
+              Data Entry & Office Productivity with NVDA / JAWS
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">
+              Master spreadsheets, documentation shortcuts, and blind-accessible speed typing.
+            </p>
+</div>
+</div>
+<!-- Adaptations Badges -->
+<div class="flex flex-wrap gap-1.5 my-space-xs">
+<span class="inline-flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">sign_language</span>
+<span>ISL Indian Sign Language Video</span>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">closed_caption</span>
+<span>Bilingual Captions (English & Hindi)</span>
+</span>
+</div>
+<!-- Progress Indicator -->
+<div class="my-space-sm bg-surface-container-low rounded-lg p-2.5">
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm mb-1">
+<span class="font-semibold">Lesson 3: Advanced Sheet Macros</span>
+<span class="font-bold text-secondary">30% Completed</span>
+</div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="30" class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden" role="progressbar">
+<div class="h-full bg-secondary rounded-full" style="width: 30%;"></div>
+</div>
+</div>
+</div>
+<div class="pt-space-xs flex items-center gap-space-sm">
+<button aria-label="Resume Lesson 3 of Data Entry Productivity" class="flex-1 h-12 bg-primary hover:bg-primary-container text-on-primary rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+<span>Resume Lesson 3</span>
+</button>
+<button aria-label="Course syllabus and offline materials" class="w-12 h-12 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface flex items-center justify-center shrink-0 transition-colors">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+</button>
+</div>
+</article>
+<!-- Course Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between gap-space-xs mb-space-xs">
+<div class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full text-tertiary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">corporate_fare</span>
+<span>Microsoft Philanthropies & DEPwD</span>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold bg-primary-fixed px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[13px]">fiber_new</span>
+<span>Cohort Starts Mon</span>
+</span>
+</div>
+<div class="flex gap-space-sm mb-space-xs">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Indian youth using tactile display device and high contrast screen setup for AI prompt engineering and data labeling training" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0JGA8upfUyrtnqFKICAR9GGa11TyjueC5RVrHmi3Xfa2rBjsV08TQUAgbLa2uP_C4SBULjvieSiPfGDhVSLLk4aFvUCOCiMFwGqfIX73jp2OANrNqncUrB2ZlZZgKbulRN3tI-4IjU2LirP5YEGYQ6MXyL4QA03gQ2iEfUI8E9yeCTBpNuvMQIgo99GlvQtuVQqVG2BF8SeENNmE5XOosLPWKM8f6tlqtKPtVGKtW"/>
+</div>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight line-clamp-2">
+              Python & AI Data Annotation for PwD Professionals
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">
+              High-demand data labelling and foundation model fine-tuning workflow training.
+            </p>
+</div>
+</div>
+<!-- Adaptations Badges -->
+<div class="flex flex-wrap gap-1.5 my-space-xs">
+<span class="inline-flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-primary">keyboard_tab</span>
+<span>Keyboard-Only Navigation</span>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary">contrast</span>
+<span>High-Contrast Visuals</span>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">description</span>
+<span>Audio Transcripts</span>
+</span>
+</div>
+<!-- Grant / Sponsorship Notice -->
+<div class="my-space-sm bg-surface-container-low rounded-lg p-2.5 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">card_membership</span>
+<span class="font-label-sm text-label-sm text-on-surface">100% Fee waived under National Handicapped Finance & Dev Corp (NHFDC).</span>
+</div>
+</div>
+<div class="pt-space-xs flex items-center gap-space-sm">
+<button aria-label="Enroll for Free in Python and AI Data Annotation Course" class="flex-1 h-12 bg-primary hover:bg-primary-container text-on-primary rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+<span>Enroll for Free (Govt Sponsored)</span>
+</button>
+<button aria-label="Share this opportunity with a friend" class="w-12 h-12 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface flex items-center justify-center shrink-0 transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+</div>
+</article>
+</section>
+<!-- Accessible Audio Floating Sticky Player Strip -->
+<aside aria-label="Mini Audio Study Player" class="sticky bottom-2 inset-x-0 mt-space-md z-40 bg-surface-container-highest/95 backdrop-blur-md rounded-xl p-space-sm shadow-md flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-xs relative">
+<span class="material-symbols-outlined text-[20px] animate-pulse">graphic_eq</span>
+<span class="sr-only">Audio lesson playing</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider leading-none">Audio Study Mode</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate leading-tight mt-0.5">Lesson 4.2: Semantic HTML Tags</span>
+</div>
+</div>
+<div class="flex items-center gap-1 shrink-0">
+<button aria-label="Skip backwards 15 seconds" class="w-10 h-10 rounded-full hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors" id="skip-back-btn">
+<span class="material-symbols-outlined text-[20px]">export_notes</span>
+</button>
+<button aria-label="Pause audio lesson" class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-xs transition-transform active:scale-95" id="play-pause-btn">
+<span class="material-symbols-outlined text-[22px]" id="play-icon">pause</span>
+</button>
+<button aria-label="Skip forward 15 seconds" class="w-10 h-10 rounded-full hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors" id="skip-fwd-btn">
+<span class="material-symbols-outlined text-[20px]">apps</span>
+</button>
+</div>
+</aside>
+</div>
+<script>
+  // Simple interactive filter chip selection for high accessibility
+  const chips = document.querySelectorAll('.filter-chip');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chips.forEach(c => {
+        c.classList.remove('bg-primary', 'text-on-primary');
+        c.classList.add('bg-surface-container-high', 'text-on-surface');
+        c.setAttribute('aria-selected', 'false');
+      });
+      chip.classList.remove('bg-surface-container-high', 'text-on-surface');
+      chip.classList.add('bg-primary', 'text-on-primary');
+      chip.setAttribute('aria-selected', 'true');
+    });
+  });
+
+  // Mini Audio Player Toggle
+  const playPauseBtn = document.getElementById('play-pause-btn');
+  const playIcon = document.getElementById('play-icon');
+  let isPlaying = true;
+
+  if (playPauseBtn && playIcon) {
+    playPauseBtn.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      if (isPlaying) {
+        playIcon.textContent = 'pause';
+        playPauseBtn.setAttribute('aria-label', 'Pause audio lesson');
+      } else {
+        playIcon.textContent = 'play_arrow';
+        playPauseBtn.setAttribute('aria-label', 'Resume audio lesson');
+      }
+    });
+  }
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.06)]" data-active-classes="text-primary after:content-[''] after:w-8 after:h-0.5 after:bg-primary after:rounded-full after:mt-0.5"><div class="h-20 px-space-xs flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="jobs" href="#"><span class="material-symbols-outlined text-[24px]">work</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Jobs</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 transition-all text-primary after:content-[''] after:w-8 after:h-0.5 after:bg-primary after:rounded-full after:mt-0.5" data-path="learn" href="#"><span class="material-symbols-outlined text-[24px]">school</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Learn</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="schemes" href="#"><span class="material-symbols-outlined text-[24px]">account_balance</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Schemes</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[48px] py-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="vault-me" href="#"><span class="material-symbols-outlined text-[24px]">badge</span><span class="font-label-sm text-label-sm mt-0.5 font-medium">Vault & Me</span></a></div></nav></body></html>
